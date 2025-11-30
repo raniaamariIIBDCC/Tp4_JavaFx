@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml" fx:controller="ProductController">
+    <Label text="Nom du produit:" />
+    <TextField fx:id="nameField" layoutX="120.0" layoutY="20.0" />
+
+    <Label text="Prix du produit:" layoutY="60.0" />
+    <TextField fx:id="priceField" layoutX="120.0" layoutY="60.0" />
+
+    <Button text="Ajouter" layoutX="120.0" layoutY="100.0" onAction="#addProduct" />
+
+    <ListView fx:id="productListView" layoutY="140.0" prefHeight="200.0" prefWidth="300.0" />
+</AnchorPane>
